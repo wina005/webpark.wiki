@@ -8,4 +8,16 @@ WebMark IDE installation tutorial:
 > _(Wina Team - Wina Soft)_  
 
 ## 1. Download steps in the official website
-## 2. Download steps in the repository:
+...  
+Then **Update**
+
+## 2. Download steps in the repository
+Open the download/directory and select the installer for your system:
+
+| Name            | System  | Type         |
+|-----------------|---------|--------------|
+| webpark.msi     | Windows | Installer-B  |
+| webpark.app     | MacOS   | Application  |
+| webpark64       | Linux   | Application  |
+
+Then **Update**
