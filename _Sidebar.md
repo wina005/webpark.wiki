@@ -1,0 +1,2 @@
+- [[Home|Home]]
+- [[Installation Guide|Installation]]
