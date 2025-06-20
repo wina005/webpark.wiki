@@ -8,8 +8,24 @@ WebMark IDE installation tutorial:
 > _(Wina Team - Wina Soft)_  
 
 ## 1. Download steps in the official website
-...  
-Then **Install**
+Select the selection box in the upper left corner to change the **language** of the website:  
+<div align="center">
+  <img src="https://github.com/53738091-c484-415e-b43a-a0e8ad6e368d">
+</div>
+For example English:  
+<div align="center">
+  <img src="https://github.com/99783dd8-4e81-49a1-a741-7c6e9859a46e">
+</div>
+Click on `Download`:  
+<div align="center">
+  <img src="https://github.com/5271e656-96ee-4f16-8bba-eace2538c4bc">
+</div>
+Click on `WebPark`:  
+<div align="center">
+  <img src="https://github.com/8d8cae8b-60c1-4c73-ba22-e1faa60e8153">
+</div>
+Choose the link that is compatible with your system.  
+Then **Install**  
 
 ## 2. Download steps in the repository
 Open the download/directory and select the files for your system:
@@ -20,7 +36,7 @@ Open the download/directory and select the files for your system:
 | webpark.app     | MacOS   | Application  |
 | webpark-l.zip   | Linux   | Zipped       |
 
-Then **Install**
+Then **Install**  
 
 ## 3. Install
 **If you have installed `Application`, you can directly open and use it. Else, you need to install it (Shows Windows 11 Zipped):**  
