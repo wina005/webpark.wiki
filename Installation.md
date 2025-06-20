@@ -23,4 +23,4 @@ Open the download/directory and select the installer for your system:
 Then **Install**
 
 ## 3. Install
-If you have installed `Application`, you can directly open and use it. Otherwise, you need to install it (the following shows the Windows installer):
+If you have installed `Application`, you can directly open and use it. Else, you need to install it (the following shows the Windows installer):  
