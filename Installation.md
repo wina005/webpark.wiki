@@ -25,4 +25,4 @@ Then **Install**
 ## 3. Install
 **If you have installed `Application`, you can directly open and use it. Else, you need to install it (Shows Windows 11 Zipped):**  
 Extract webpark-wzip to the `C:\Wina\WebPark` directory (modifiable)  
-double-click `bin/webpark64.exe` to complete the process.  
+Double-click `bin/webpark64.exe` to complete the process.  
