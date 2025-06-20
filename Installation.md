@@ -16,9 +16,9 @@ Open the download/directory and select the installer for your system:
 
 | Name            | System  | Type         |
 |-----------------|---------|--------------|
-| webpark.msi     | Windows | Installer    |
+| webpark-w.zip   | Windows | Zipped       |
 | webpark.app     | MacOS   | Application  |
-| webpark64       | Linux   | Application  |
+| webpark-l.zip   | Linux   | Zipped       |
 
 Then **Install**
 
