@@ -1,8 +1,11 @@
-WebPark IDE安装教程：
+WebMark IDE installation tutorial:  
 
 > [!NOTE]
-> 建议到官网下载：[Wina Website](https://wina.fwh.is)  
-> 免费域名，请谅解  
-> 官网内下载步骤：[]()  
-> 仓库内下载步骤：[]()  
+> Suggest downloading from the official website: [Wina Website](https://wina.fwh.is)  
+> Free domain name, please understand  
+> Download steps on the official website: []()  
+> Download steps within the repository: []()  
 > _(Wina Team - Wina Soft)_  
+
+## 1. Download steps on the official website
+## 2. Download steps within the repository:
