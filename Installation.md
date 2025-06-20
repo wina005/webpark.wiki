@@ -12,7 +12,7 @@ WebMark IDE installation tutorial:
 Then **Install**
 
 ## 2. Download steps in the repository
-Open the download/directory and select the installer for your system:
+Open the download/directory and select the files for your system:
 
 | Name            | System  | Type         |
 |-----------------|---------|--------------|
@@ -23,4 +23,5 @@ Open the download/directory and select the installer for your system:
 Then **Install**
 
 ## 3. Install
-If you have installed `Application`, you can directly open and use it. Else, you need to install it (the following shows the Windows installer):  
+If you have installed `Application`, you can directly open and use it. Else, you need to install it (the following shows the Windows 11 Zipped):
+Extract webpark-wzip to the `C:\Wina\WebPark` directory (modifiable), double-click `bin/webpark64.exe` to complete the process.  
