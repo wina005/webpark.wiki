@@ -4,4 +4,6 @@
 
 ## [[Home|Home]]
 ## [[Installation Guide|Installation]]
+## [[Getting Start|Start]]
+## [[Option|Option]]
 _(Wina Team - Wina Soft)_
